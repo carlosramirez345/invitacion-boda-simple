@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Exclusiva | Nombre del Evento</title>
+    <meta property="og:title" content="Estás invitado a un evento inolvidable">
+    <meta property="og:description" content="Acompáñanos a celebrar. Haz clic para ver los detalles y confirmar tu asistencia.">
+    <meta property="og:image" content="URL_DE_TU_IMAGEN_MINIATURA.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <button id="audio-toggle" class="audio-btn" aria-label="Reproducir música">
+        🎵 <span id="audio-status">Play</span>
+    </button>
+    <audio id="bg-music" loop>
+        <source src="assets/audio/cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="pre-title">Tenemos el honor de invitarte a la celebración de</p>
+            <h1 class="title">Santiago & Valeria</h1>
+            <p class="date">26 de Diciembre, 2026</p>
+        </div>
+    </header>
+
+    <section class="countdown-section">
+        <h2>Faltan</h2>
+        <div id="countdown" class="countdown-container">
+            </div>
+    </section>
+
+    <section class="location-section">
+        <h2>Ubicación</h2>
+        <p>Salón Country San Manuel</p>
+        <a href="https://maps.app.goo.gl/CWjQB4KzYYBpCuHC7" target="_blank" rel="noopener noreferrer" class="btn-primary">Ver en Google Maps</a>
+    </section>
+
+    <section class="dress-code">
+        <h2>Código de Vestimenta</h2>
+        <p><strong>Formal / Etiqueta Rigurosa</strong></p>
+        <div class="color-palette">
+            <span class="color-dot black"></span>
+            <span class="color-dot gold"></span>
+            <span class="color-dot navy"></span>
+        </div>
+    </section>
+
+    <section class="rsvp-section">
+        <h2>Confirmación de Asistencia</h2>
+        <p>Por favor, confirma tu asistencia antes del 1 de Diciembre.</p>
+        <a href="https://wa.me/521234567890?text=¡Hola!%20Confirmo%20mi%20asistencia%20al%20evento.%20Mi%20nombre%20es:%20" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">Confirmar por WhatsApp</a>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
